@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="LoRA Adapter &amp; Tabular ML Kit">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0B1528"/><stop offset="100%" stop-color="#15284A"/></linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2DD4BF"/><stop offset="100%" stop-color="#F472B6"/></linearGradient>
+    <radialGradient id="orbGlow" cx="78%" cy="42%" r="48%"><stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/><stop offset="60%" stop-color="#F472B6" stop-opacity="0.06"/><stop offset="100%" stop-color="#0B1528" stop-opacity="0"/></radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#microGrid)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#orbGlow)"/>
+  <rect x="0" y="0" width="1200" height="5" fill="url(#accentBar)"/>
+  <rect x="56" y="48" width="316" height="28" rx="14" fill="#2DD4BF" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="72" cy="62" r="4" fill="#2DD4BF"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="84" y="66" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ML ENGINEER · LORA &amp; TABULAR ML KIT</text>
+  <text x="56" y="132" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.6">LoRA Adapter &amp; Tabular ML Kit</text>
+  <text x="56" y="162" fill="#F472B6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">pytorch-lora-tabular-ml-kit  ·  Deep Cobalt Night &amp; Electric Mint</text>
+  <text x="56" y="206" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5">Pure-Python LoRA weight-merge parity verifier, gradient-boosted</text>
+  <text x="56" y="232" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5">lead ranker with ROC-AUC, and Isolation Forest telemetry anomaly detector.</text>
+  <rect x="56" y="274" width="166" height="32" rx="8" fill="#101F3B" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1"/><text x="139.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">LoRA Merge Parity</text>
+  <rect x="234" y="274" width="150" height="32" rx="8" fill="#101F3B" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1"/><text x="309.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">GBT Lead Ranker</text>
+  <rect x="396" y="274" width="158" height="32" rx="8" fill="#101F3B" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1"/><text x="475.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Isolation Forest</text>
+  <g transform="translate(815, 55)">
+    <rect x="0" y="0" width="330" height="245" rx="18" fill="#101F3B" fill-opacity="0.9" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">TENSOR &amp; MODEL PIPELINE</text>
+    <g transform="translate(36, 58)">
+      <rect x="0" y="0" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.85"/>
+      <rect x="54" y="0" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.35"/>
+      <rect x="108" y="0" width="44" height="44" rx="8" fill="#F472B6" opacity="0.65"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.4s" repeatCount="indefinite"/></rect>
+      <rect x="162" y="0" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.5"/>
+      <rect x="216" y="0" width="44" height="44" rx="8" fill="#F472B6" opacity="0.85"/>
+      <rect x="0" y="54" width="44" height="44" rx="8" fill="#F472B6" opacity="0.45"/>
+      <rect x="54" y="54" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.9"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.8s" repeatCount="indefinite"/></rect>
+      <rect x="108" y="54" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.4"/>
+      <rect x="162" y="54" width="44" height="44" rx="8" fill="#F472B6" opacity="0.8"/>
+      <rect x="216" y="54" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.3"/>
+      <rect x="0" y="108" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.6"/>
+      <rect x="54" y="108" width="44" height="44" rx="8" fill="#F472B6" opacity="0.75"/>
+      <rect x="108" y="108" width="44" height="44" rx="8" fill="#F472B6" opacity="0.35"/>
+      <rect x="162" y="108" width="44" height="44" rx="8" fill="#2DD4BF" opacity="0.9"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.2s" repeatCount="indefinite"/></rect>
+      <rect x="216" y="108" width="44" height="44" rx="8" fill="#F472B6" opacity="0.5"/>
+    </g>
+  </g>
+</svg>
